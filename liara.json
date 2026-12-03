@@ -1,0 +1,18 @@
+{
+  "app": "report",
+  "image": "metabase/metabase:v0.65.8",
+  "port": 3000,
+  "build": {
+    "location": "germany"
+  },
+  "disks": [
+    {
+      "name": "plugins",
+      "mountTo": "/plugins"
+    },
+    {
+      "name": "tmp",
+      "mountTo": "/tmp"
+    }
+  ]
+}
